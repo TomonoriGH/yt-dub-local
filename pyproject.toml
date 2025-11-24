@@ -1,0 +1,18 @@
+[project]
+name = "yt-dub-local"
+version = "0.1.0"
+description = "Download a video, transcribe/translate and create dubbed version using yt-dlp, Groq APIs and ffmpeg"
+authors = [ { name = "your-name", email = "you@example.com" } ]
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.urls]
+homepage = ""
+
+[project.dependencies]
+yt-dlp = "*"
+requests = "*"
+python-dotenv = "*"
+
+[project.scripts]
+yt-dub-local = "yt_dub_local.cli:main"
